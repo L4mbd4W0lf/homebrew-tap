@@ -1,6 +1,6 @@
 cask "cerberusssh" do
-  version "0.3.5"
-  sha256 "72ecd7ea3da23ffb8bdc8ba15a35981fe9f78e0d58cfed8f729e27e9727dbc42"
+  version "0.4.0"
+  sha256 "c31444c8f5158b6970c4f888c3a972f4c120ffbeac45f514a2d671f50bd8815c"
 
   url "https://github.com/L4mbd4W0lf/cerberus-ssh/releases/download/v#{version}/CerberusSSH-#{version}.zip"
   name "CerberusSSH"
