@@ -14,7 +14,9 @@ cask "cerberusssh" do
   zap trash: [
     "~/Library/Application Support/CerberusSSH",
     "~/Library/Preferences/com.cerberusssh.plist",
+    "~/Library/Preferences/com.mythicalsoft.CerberusSSH.plist",
     "~/Library/Saved Application State/com.cerberusssh.savedState",
+    "~/Library/Saved Application State/com.mythicalsoft.CerberusSSH.savedState",
   ]
 
   caveats <<~EOS
